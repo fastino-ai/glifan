@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated_at": "2026-12-01T12:24:59.243739+00:00",
+ "updated_at": "2026-12-02T12:24:17.197183+00:00",
  "model": "e8f2eeb5-e168-4ffa-a992-f557d7357edd",
  "teams": {
   "glifan": {
@@ -20,7 +20,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-01T12:24:59.243739+00:00",
+   "error_at": "2026-12-02T12:24:17.197183+00:00",
    "players": [
     null,
     null,
@@ -47,7 +47,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://ai-gateway.vercel.sh/v1/evaluate",
-   "error_at": "2026-12-01T12:24:59.243739+00:00",
+   "error_at": "2026-12-02T12:24:17.197183+00:00",
    "players": [
     null,
     null,
@@ -74,7 +74,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-01T12:24:59.243739+00:00",
+   "error_at": "2026-12-02T12:24:17.197183+00:00",
    "players": [
     null,
     null,
@@ -146,7 +146,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-01T12:24:59.243739+00:00",
+   "set_at": "2026-12-02T12:24:17.197183+00:00",
    "players": [
     {
      "player_id": "00-0036442",
@@ -266,7 +266,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-01T12:24:59.243739+00:00",
+   "set_at": "2026-12-02T12:24:17.197183+00:00",
    "players": [
     {
      "player_id": "00-0037834",
@@ -376,7 +376,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-01T12:24:59.243739+00:00",
+   "set_at": "2026-12-02T12:24:17.197183+00:00",
    "players": [
     {
      "player_id": "00-0036389",

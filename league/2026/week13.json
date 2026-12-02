@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated_at": "2026-12-01T12:24:59.243739+00:00",
+ "updated_at": "2026-12-02T12:24:17.197183+00:00",
  "model": "e8f2eeb5-e168-4ffa-a992-f557d7357edd",
  "teams": {
   "glifan": {
@@ -20,7 +20,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-01T12:24:59.243739+00:00"
+   "error_at": "2026-12-02T12:24:17.197183+00:00"
   },
   "jev": {
    "name": "Jev",
@@ -38,7 +38,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://ai-gateway.vercel.sh/v1/evaluate",
-   "error_at": "2026-12-01T12:24:59.243739+00:00"
+   "error_at": "2026-12-02T12:24:17.197183+00:00"
   },
   "decide_base": {
    "name": "GLiNER Decide (untrained)",
@@ -56,7 +56,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-01T12:24:59.243739+00:00"
+   "error_at": "2026-12-02T12:24:17.197183+00:00"
   },
   "experts": {
    "name": "FantasyPros experts",
@@ -119,7 +119,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-01T12:24:59.243739+00:00"
+   "set_at": "2026-12-02T12:24:17.197183+00:00"
   },
   "season_avg": {
    "name": "Season-average manager",
@@ -174,7 +174,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-01T12:24:59.243739+00:00"
+   "set_at": "2026-12-02T12:24:17.197183+00:00"
   },
   "hot_hand": {
    "name": "Hot-hand manager",
@@ -226,7 +226,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-01T12:24:59.243739+00:00"
+   "set_at": "2026-12-02T12:24:17.197183+00:00"
   }
  }
 }
