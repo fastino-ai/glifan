@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "updated_at": "2026-12-02T12:24:17.197183+00:00",
+ "updated_at": "2026-12-03T21:04:39.833241+00:00",
  "model": "e8f2eeb5-e168-4ffa-a992-f557d7357edd",
  "teams": {
   "glifan": {
@@ -20,7 +20,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-02T12:24:17.197183+00:00",
+   "error_at": "2026-12-03T21:04:39.833241+00:00",
    "players": [
     null,
     null,
@@ -47,7 +47,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://ai-gateway.vercel.sh/v1/evaluate",
-   "error_at": "2026-12-02T12:24:17.197183+00:00",
+   "error_at": "2026-12-03T21:04:39.833241+00:00",
    "players": [
     null,
     null,
@@ -74,7 +74,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-02T12:24:17.197183+00:00",
+   "error_at": "2026-12-03T21:04:39.833241+00:00",
    "players": [
     null,
     null,
@@ -92,61 +92,61 @@
    "params": "humans",
    "lineup": [
     "00-0036442",
-    "00-0037840",
     "00-0038134",
+    "00-0037840",
+    "00-0036912",
     "00-0039337",
-    "00-0037247",
     "00-0040663",
-    "00-0036912"
+    "00-0037247"
    ],
    "scores": {
     "00-0033873": {
-     "score": 18.0,
-     "expert_rank": "QB9"
+     "score": 17.1,
+     "expert_rank": "QB10"
     },
     "00-0036442": {
-     "score": 24.3,
-     "expert_rank": "QB1"
+     "score": 21.5,
+     "expert_rank": "QB2"
     },
     "00-0036912": {
-     "score": 13.6,
-     "expert_rank": "WR17"
-    },
-    "00-0037247": {
-     "score": 16.5,
-     "expert_rank": "WR7"
-    },
-    "00-0037840": {
-     "score": 15.5,
-     "expert_rank": "RB12"
-    },
-    "00-0038134": {
-     "score": 0.0,
-     "expert_rank": null
-    },
-    "00-0038606": {
-     "score": 0.0,
-     "expert_rank": null
-    },
-    "00-0039337": {
-     "score": 16.6,
+     "score": 17.2,
      "expert_rank": "WR6"
     },
+    "00-0037247": {
+     "score": 14.5,
+     "expert_rank": "WR13"
+    },
+    "00-0037840": {
+     "score": 12.7,
+     "expert_rank": "RB19"
+    },
+    "00-0038134": {
+     "score": 17.0,
+     "expert_rank": "RB8"
+    },
+    "00-0038606": {
+     "score": 3.8,
+     "expert_rank": "WR92"
+    },
+    "00-0039337": {
+     "score": 15.5,
+     "expert_rank": "WR8"
+    },
     "00-0039915": {
-     "score": 10.1,
-     "expert_rank": "WR35"
+     "score": 11.2,
+     "expert_rank": "WR25"
     },
     "00-0040663": {
-     "score": 12.8,
+     "score": 11.4,
      "expert_rank": "TE4"
     },
     "00-0040719": {
-     "score": 0.0,
-     "expert_rank": null
+     "score": 2.2,
+     "expert_rank": "RB67"
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-02T12:24:17.197183+00:00",
+   "set_at": "2026-12-03T21:04:39.833241+00:00",
    "players": [
     {
      "player_id": "00-0036442",
@@ -154,17 +154,8 @@
      "pos": "QB",
      "team": "CIN",
      "ecr": 56.17,
-     "score": 24.3,
-     "expert_rank": "QB1"
-    },
-    {
-     "player_id": "00-0037840",
-     "name": "Kyren Williams",
-     "pos": "RB",
-     "team": "LA",
-     "ecr": 46.67,
-     "score": 15.5,
-     "expert_rank": "RB12"
+     "score": 21.5,
+     "expert_rank": "QB2"
     },
     {
      "player_id": "00-0038134",
@@ -172,35 +163,17 @@
      "pos": "RB",
      "team": "KC",
      "ecr": 7.5,
-     "score": 0.0,
-     "expert_rank": null
+     "score": 17.0,
+     "expert_rank": "RB8"
     },
     {
-     "player_id": "00-0039337",
-     "name": "Malik Nabers",
-     "pos": "WR",
-     "team": "NYG",
-     "ecr": 30.0,
-     "score": 16.6,
-     "expert_rank": "WR6"
-    },
-    {
-     "player_id": "00-0037247",
-     "name": "George Pickens",
-     "pos": "WR",
-     "team": "DAL",
-     "ecr": 19.83,
-     "score": 16.5,
-     "expert_rank": "WR7"
-    },
-    {
-     "player_id": "00-0040663",
-     "name": "Harold Fannin Jr.",
-     "pos": "TE",
-     "team": "CLE",
-     "ecr": 101.67,
-     "score": 12.8,
-     "expert_rank": "TE4"
+     "player_id": "00-0037840",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "team": "LA",
+     "ecr": 46.67,
+     "score": 12.7,
+     "expert_rank": "RB19"
     },
     {
      "player_id": "00-0036912",
@@ -208,8 +181,35 @@
      "pos": "WR",
      "team": "PHI",
      "ecr": 21.33,
-     "score": 13.6,
-     "expert_rank": "WR17"
+     "score": 17.2,
+     "expert_rank": "WR6"
+    },
+    {
+     "player_id": "00-0039337",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "team": "NYG",
+     "ecr": 30.0,
+     "score": 15.5,
+     "expert_rank": "WR8"
+    },
+    {
+     "player_id": "00-0040663",
+     "name": "Harold Fannin Jr.",
+     "pos": "TE",
+     "team": "CLE",
+     "ecr": 101.67,
+     "score": 11.4,
+     "expert_rank": "TE4"
+    },
+    {
+     "player_id": "00-0037247",
+     "name": "George Pickens",
+     "pos": "WR",
+     "team": "DAL",
+     "ecr": 19.83,
+     "score": 14.5,
+     "expert_rank": "WR13"
     }
    ]
   },
@@ -266,7 +266,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-02T12:24:17.197183+00:00",
+   "set_at": "2026-12-03T21:04:39.833241+00:00",
    "players": [
     {
      "player_id": "00-0037834",
@@ -376,7 +376,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-02T12:24:17.197183+00:00",
+   "set_at": "2026-12-03T21:04:39.833241+00:00",
    "players": [
     {
      "player_id": "00-0036389",
