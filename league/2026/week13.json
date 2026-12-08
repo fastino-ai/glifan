@@ -20,7 +20,17 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-06T19:47:32.315581+00:00"
+   "error_at": "2026-12-06T19:47:32.315581+00:00",
+   "points": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "optimal_points": 108.16
   },
   "jev": {
    "name": "Jev",
@@ -38,7 +48,17 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://ai-gateway.vercel.sh/v1/evaluate",
-   "error_at": "2026-12-06T19:47:32.315581+00:00"
+   "error_at": "2026-12-06T19:47:32.315581+00:00",
+   "points": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "optimal_points": 144.68
   },
   "decide_base": {
    "name": "GLiNER Decide (untrained)",
@@ -56,7 +76,17 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-06T19:47:32.315581+00:00"
+   "error_at": "2026-12-06T19:47:32.315581+00:00",
+   "points": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "optimal_points": 121.02
   },
   "experts": {
    "name": "FantasyPros experts",
@@ -119,7 +149,17 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-06T19:47:32.315581+00:00"
+   "set_at": "2026-12-06T19:47:32.315581+00:00",
+   "points": [
+    10.24,
+    19.0,
+    2.5,
+    16.0,
+    4.7,
+    11.1,
+    5.3
+   ],
+   "optimal_points": 84.3
   },
   "season_avg": {
    "name": "Season-average manager",
@@ -202,7 +242,17 @@
      "slot": 5
     }
    },
-   "set_at": "2026-12-06T19:47:32.315581+00:00"
+   "set_at": "2026-12-06T19:47:32.315581+00:00",
+   "points": [
+    29.32,
+    3.5,
+    16.3,
+    5.2,
+    20.9,
+    10.8,
+    4.5
+   ],
+   "optimal_points": 71.82
   },
   "hot_hand": {
    "name": "Hot-hand manager",
@@ -254,7 +304,51 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-06T19:47:32.315581+00:00"
+   "set_at": "2026-12-06T19:47:32.315581+00:00",
+   "points": [
+    0.0,
+    14.3,
+    15.6,
+    29.2,
+    9.4,
+    5.3,
+    4.9
+   ],
+   "optimal_points": 84.5
   }
+ },
+ "results": {
+  "totals": {
+   "glifan": 0.0,
+   "jev": 0.0,
+   "decide_base": 0.0,
+   "experts": 68.84,
+   "season_avg": 90.52,
+   "hot_hand": 78.7
+  },
+  "matchups": [
+   {
+    "home": "jev",
+    "away": "decide_base",
+    "home_pts": 0.0,
+    "away_pts": 0.0,
+    "winner": null
+   },
+   {
+    "home": "hot_hand",
+    "away": "experts",
+    "home_pts": 78.7,
+    "away_pts": 68.84,
+    "winner": "hot_hand"
+   },
+   {
+    "home": "season_avg",
+    "away": "glifan",
+    "home_pts": 90.52,
+    "away_pts": 0.0,
+    "winner": "season_avg"
+   }
+  ],
+  "graded_at": "2026-12-08T12:18:27.553647+00:00"
  }
 }
