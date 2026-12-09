@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated_at": "2026-12-08T12:18:09.890388+00:00",
+ "updated_at": "2026-12-09T12:21:35.129552+00:00",
  "model": "e8f2eeb5-e168-4ffa-a992-f557d7357edd",
  "teams": {
   "glifan": {
@@ -20,7 +20,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-08T12:18:09.890388+00:00",
+   "error_at": "2026-12-09T12:21:35.129552+00:00",
    "players": [
     null,
     null,
@@ -47,7 +47,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://ai-gateway.vercel.sh/v1/evaluate",
-   "error_at": "2026-12-08T12:18:09.890388+00:00",
+   "error_at": "2026-12-09T12:21:35.129552+00:00",
    "players": [
     null,
     null,
@@ -74,7 +74,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-08T12:18:09.890388+00:00",
+   "error_at": "2026-12-09T12:21:35.129552+00:00",
    "players": [
     null,
     null,
@@ -93,7 +93,7 @@
    "lineup": [
     "00-0036442",
     "00-0038134",
-    "00-0037840",
+    "00-0036223",
     "00-0036912",
     "00-0039337",
     "00-0040663",
@@ -101,56 +101,56 @@
    ],
    "scores": {
     "00-0033873": {
-     "score": 16.4,
-     "expert_rank": "QB11"
-    },
-    "00-0036223": {
-     "score": 0.0,
-     "expert_rank": null
-    },
-    "00-0036442": {
-     "score": 18.5,
+     "score": 19.0,
      "expert_rank": "QB6"
     },
+    "00-0036223": {
+     "score": 16.4,
+     "expert_rank": "RB9"
+    },
+    "00-0036442": {
+     "score": 19.8,
+     "expert_rank": "QB4"
+    },
     "00-0036912": {
-     "score": 17.3,
-     "expert_rank": "WR6"
+     "score": 17.5,
+     "expert_rank": "WR5"
     },
     "00-0037840": {
-     "score": 13.1,
-     "expert_rank": "RB19"
+     "score": 12.2,
+     "expert_rank": "RB25"
     },
     "00-0038134": {
-     "score": 16.7,
-     "expert_rank": "RB8"
+     "score": 20.8,
+     "expert_rank": "RB3"
     },
     "00-0038606": {
-     "score": 0.0,
-     "expert_rank": null
+     "score": 6.9,
+     "expert_rank": "WR63"
     },
     "00-0039337": {
-     "score": 14.6,
-     "expert_rank": "WR12"
+     "score": 13.9,
+     "expert_rank": "WR16"
     },
     "00-0039915": {
-     "score": 10.4,
-     "expert_rank": "WR29"
+     "score": 13.7,
+     "expert_rank": "WR17"
     },
     "00-0040128": {
-     "score": 0.0,
-     "expert_rank": null
+     "score": 10.4,
+     "expert_rank": "TE8"
     },
     "00-0040663": {
-     "score": 10.9,
-     "expert_rank": "TE6"
+     "score": 11.6,
+     "expert_rank": "TE4"
     },
     "00-0040719": {
-     "score": 0.0,
-     "expert_rank": null
+     "score": 4.3,
+     "expert_rank": "RB52"
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-08T12:18:09.890388+00:00",
+   "set_at": "2026-12-09T12:21:35.129552+00:00",
    "players": [
     {
      "player_id": "00-0036442",
@@ -158,8 +158,8 @@
      "pos": "QB",
      "team": "CIN",
      "ecr": 56.17,
-     "score": 18.5,
-     "expert_rank": "QB6"
+     "score": 19.8,
+     "expert_rank": "QB4"
     },
     {
      "player_id": "00-0038134",
@@ -167,17 +167,17 @@
      "pos": "RB",
      "team": "KC",
      "ecr": 7.5,
-     "score": 16.7,
-     "expert_rank": "RB8"
+     "score": 20.8,
+     "expert_rank": "RB3"
     },
     {
-     "player_id": "00-0037840",
-     "name": "Kyren Williams",
+     "player_id": "00-0036223",
+     "name": "Jonathan Taylor",
      "pos": "RB",
-     "team": "LA",
-     "ecr": 46.67,
-     "score": 13.1,
-     "expert_rank": "RB19"
+     "team": "IND",
+     "ecr": 7.0,
+     "score": 16.4,
+     "expert_rank": "RB9"
     },
     {
      "player_id": "00-0036912",
@@ -185,8 +185,8 @@
      "pos": "WR",
      "team": "PHI",
      "ecr": 21.33,
-     "score": 17.3,
-     "expert_rank": "WR6"
+     "score": 17.5,
+     "expert_rank": "WR5"
     },
     {
      "player_id": "00-0039337",
@@ -194,8 +194,8 @@
      "pos": "WR",
      "team": "NYG",
      "ecr": 30.0,
-     "score": 14.6,
-     "expert_rank": "WR12"
+     "score": 13.9,
+     "expert_rank": "WR16"
     },
     {
      "player_id": "00-0040663",
@@ -203,8 +203,8 @@
      "pos": "TE",
      "team": "CLE",
      "ecr": 101.67,
-     "score": 10.9,
-     "expert_rank": "TE6"
+     "score": 11.6,
+     "expert_rank": "TE4"
     },
     {
      "player_id": "00-0039915",
@@ -212,8 +212,8 @@
      "pos": "WR",
      "team": "LAC",
      "ecr": 43.17,
-     "score": 10.4,
-     "expert_rank": "WR29"
+     "score": 13.7,
+     "expert_rank": "WR17"
     }
    ]
   },
@@ -267,7 +267,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-08T12:18:09.890388+00:00",
+   "set_at": "2026-12-09T12:21:35.129552+00:00",
    "players": [
     {
      "player_id": "00-0037834",
@@ -383,7 +383,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-08T12:18:09.890388+00:00",
+   "set_at": "2026-12-09T12:21:35.129552+00:00",
    "players": [
     {
      "player_id": "00-0036389",
