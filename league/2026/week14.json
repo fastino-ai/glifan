@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated_at": "2026-12-10T21:03:54.045199+00:00",
+ "updated_at": "2026-12-12T15:05:28.326298+00:00",
  "model": "e8f2eeb5-e168-4ffa-a992-f557d7357edd",
  "teams": {
   "glifan": {
@@ -20,7 +20,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-10T21:03:54.045199+00:00"
+   "error_at": "2026-12-12T15:05:28.326298+00:00"
   },
   "jev": {
    "name": "Jev",
@@ -38,7 +38,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://ai-gateway.vercel.sh/v1/evaluate",
-   "error_at": "2026-12-10T21:03:54.045199+00:00"
+   "error_at": "2026-12-12T15:05:28.326298+00:00"
   },
   "decide_base": {
    "name": "GLiNER Decide (untrained)",
@@ -56,7 +56,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-10T21:03:54.045199+00:00"
+   "error_at": "2026-12-12T15:05:28.326298+00:00"
   },
   "experts": {
    "name": "FantasyPros experts",
@@ -64,7 +64,7 @@
    "model": "weekly expert consensus",
    "params": "humans",
    "lineup": [
-    "00-0036442",
+    "00-0033873",
     "00-0038134",
     "00-0036223",
     "00-0036912",
@@ -74,56 +74,56 @@
    ],
    "scores": {
     "00-0033873": {
-     "score": 19.4,
-     "expert_rank": "QB5"
+     "score": 19.8,
+     "expert_rank": "QB4"
     },
     "00-0036223": {
      "score": 16.5,
-     "expert_rank": "RB9"
+     "expert_rank": "RB8"
     },
     "00-0036442": {
-     "score": 19.8,
-     "expert_rank": "QB4"
+     "score": 19.4,
+     "expert_rank": "QB5"
     },
     "00-0036912": {
      "score": 17.9,
      "expert_rank": "WR5"
     },
     "00-0037840": {
-     "score": 10.6,
-     "expert_rank": "RB26"
+     "score": 10.3,
+     "expert_rank": "RB28"
     },
     "00-0038134": {
-     "score": 20.8,
-     "expert_rank": "RB3"
+     "score": 21.3,
+     "expert_rank": "RB2"
     },
     "00-0038606": {
-     "score": 5.1,
-     "expert_rank": "WR84"
+     "score": 5.6,
+     "expert_rank": "WR78"
     },
     "00-0039337": {
-     "score": 13.8,
-     "expert_rank": "WR18"
+     "score": 13.2,
+     "expert_rank": "WR20"
     },
     "00-0039915": {
      "score": 14.0,
-     "expert_rank": "WR16"
+     "expert_rank": "WR17"
     },
     "00-0040128": {
      "score": 10.4,
      "expert_rank": "TE8"
     },
     "00-0040663": {
-     "score": 11.4,
-     "expert_rank": "TE4"
+     "score": 11.6,
+     "expert_rank": "TE3"
     },
     "00-0040719": {
-     "score": 4.3,
-     "expert_rank": "RB53"
+     "score": 1.8,
+     "expert_rank": "RB73"
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-10T21:03:54.045199+00:00"
+   "set_at": "2026-12-12T15:05:28.326298+00:00"
   },
   "season_avg": {
    "name": "Season-average manager",
@@ -136,7 +136,7 @@
     "00-0032764",
     "00-0038543",
     "00-0036554",
-    "00-0040126",
+    "00-0037838",
     "00-0040715"
    ],
    "scores": {
@@ -165,17 +165,28 @@
      "score": 24.596666666666668
     },
     "00-0040126": {
-     "score": 8.60909090909091
+     "score": -99.0
     },
     "00-0040715": {
      "score": 12.3
     },
     "00-0041512": {
      "score": 6.757142857142857
+    },
+    "00-0037838": {
+     "score": 15.308333333333332
     }
    },
-   "fill_ins": {},
-   "set_at": "2026-12-10T21:03:54.045199+00:00"
+   "fill_ins": {
+    "00-0037838": {
+     "player_id": "00-0037838",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "team": "NYG",
+     "slot": 5
+    }
+   },
+   "set_at": "2026-12-12T15:05:28.326298+00:00"
   },
   "hot_hand": {
    "name": "Hot-hand manager",
@@ -192,6 +203,9 @@
     "00-0037248"
    ],
    "scores": {
+    "00-0036875": {
+     "score": 19.7
+    },
     "00-0031408": {
      "score": 12.733333333333334
     },
@@ -203,9 +217,6 @@
     },
     "00-0036389": {
      "score": 13.259999999999998
-    },
-    "00-0036875": {
-     "score": 19.7
     },
     "00-0036900": {
      "score": 13.266666666666657
@@ -233,7 +244,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-10T21:03:54.045199+00:00"
+   "set_at": "2026-12-12T15:05:28.326298+00:00"
   }
  }
 }
