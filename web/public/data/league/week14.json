@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated_at": "2026-12-12T15:05:28.326298+00:00",
+ "updated_at": "2026-12-13T15:50:01.283687+00:00",
  "model": "e8f2eeb5-e168-4ffa-a992-f557d7357edd",
  "teams": {
   "glifan": {
@@ -20,7 +20,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-12T15:05:28.326298+00:00",
+   "error_at": "2026-12-13T15:50:01.283687+00:00",
    "players": [
     null,
     null,
@@ -47,7 +47,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://ai-gateway.vercel.sh/v1/evaluate",
-   "error_at": "2026-12-12T15:05:28.326298+00:00",
+   "error_at": "2026-12-13T15:50:01.283687+00:00",
    "players": [
     null,
     null,
@@ -74,7 +74,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-12T15:05:28.326298+00:00",
+   "error_at": "2026-12-13T15:50:01.283687+00:00",
    "players": [
     null,
     null,
@@ -101,11 +101,11 @@
    ],
    "scores": {
     "00-0033873": {
-     "score": 19.8,
+     "score": 19.7,
      "expert_rank": "QB4"
     },
     "00-0036223": {
-     "score": 16.5,
+     "score": 16.7,
      "expert_rank": "RB8"
     },
     "00-0036442": {
@@ -113,11 +113,11 @@
      "expert_rank": "QB5"
     },
     "00-0036912": {
-     "score": 17.9,
-     "expert_rank": "WR5"
+     "score": 15.6,
+     "expert_rank": "WR6"
     },
     "00-0037840": {
-     "score": 10.3,
+     "score": 10.2,
      "expert_rank": "RB28"
     },
     "00-0038134": {
@@ -125,32 +125,32 @@
      "expert_rank": "RB2"
     },
     "00-0038606": {
-     "score": 5.6,
-     "expert_rank": "WR78"
+     "score": 0.0,
+     "expert_rank": null
     },
     "00-0039337": {
-     "score": 13.2,
-     "expert_rank": "WR20"
+     "score": 12.7,
+     "expert_rank": "WR21"
     },
     "00-0039915": {
-     "score": 14.0,
-     "expert_rank": "WR17"
+     "score": 13.1,
+     "expert_rank": "WR20"
     },
     "00-0040128": {
-     "score": 10.4,
+     "score": 10.5,
      "expert_rank": "TE8"
     },
     "00-0040663": {
-     "score": 11.6,
-     "expert_rank": "TE3"
+     "score": 10.8,
+     "expert_rank": "TE5"
     },
     "00-0040719": {
-     "score": 1.8,
-     "expert_rank": "RB73"
+     "score": 3.1,
+     "expert_rank": "RB62"
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-12T15:05:28.326298+00:00",
+   "set_at": "2026-12-13T15:50:01.283687+00:00",
    "players": [
     {
      "player_id": "00-0033873",
@@ -158,7 +158,7 @@
      "pos": "QB",
      "team": "KC",
      "ecr": 79.0,
-     "score": 19.8,
+     "score": 19.7,
      "expert_rank": "QB4"
     },
     {
@@ -176,7 +176,7 @@
      "pos": "RB",
      "team": "IND",
      "ecr": 7.0,
-     "score": 16.5,
+     "score": 16.7,
      "expert_rank": "RB8"
     },
     {
@@ -185,8 +185,8 @@
      "pos": "WR",
      "team": "PHI",
      "ecr": 21.33,
-     "score": 17.9,
-     "expert_rank": "WR5"
+     "score": 15.6,
+     "expert_rank": "WR6"
     },
     {
      "player_id": "00-0039915",
@@ -194,8 +194,8 @@
      "pos": "WR",
      "team": "LAC",
      "ecr": 43.17,
-     "score": 14.0,
-     "expert_rank": "WR17"
+     "score": 13.1,
+     "expert_rank": "WR20"
     },
     {
      "player_id": "00-0040663",
@@ -203,8 +203,8 @@
      "pos": "TE",
      "team": "CLE",
      "ecr": 101.67,
-     "score": 11.6,
-     "expert_rank": "TE3"
+     "score": 10.8,
+     "expert_rank": "TE5"
     },
     {
      "player_id": "00-0039337",
@@ -212,8 +212,8 @@
      "pos": "WR",
      "team": "NYG",
      "ecr": 30.0,
-     "score": 13.2,
-     "expert_rank": "WR20"
+     "score": 12.7,
+     "expert_rank": "WR21"
     }
    ]
   },
@@ -278,7 +278,7 @@
      "slot": 5
     }
    },
-   "set_at": "2026-12-12T15:05:28.326298+00:00",
+   "set_at": "2026-12-13T15:50:01.283687+00:00",
    "players": [
     {
      "player_id": "00-0037834",
@@ -395,7 +395,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-12T15:05:28.326298+00:00",
+   "set_at": "2026-12-13T15:50:01.283687+00:00",
    "players": [
     {
      "player_id": "00-0036389",
