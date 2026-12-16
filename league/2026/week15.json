@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "updated_at": "2026-12-15T12:22:54.907106+00:00",
+ "updated_at": "2026-12-16T12:16:09.369254+00:00",
  "model": "e8f2eeb5-e168-4ffa-a992-f557d7357edd",
  "teams": {
   "glifan": {
@@ -20,7 +20,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-15T12:22:54.907106+00:00"
+   "error_at": "2026-12-16T12:16:09.369254+00:00"
   },
   "jev": {
    "name": "Jev",
@@ -38,7 +38,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://ai-gateway.vercel.sh/v1/evaluate",
-   "error_at": "2026-12-15T12:22:54.907106+00:00"
+   "error_at": "2026-12-16T12:16:09.369254+00:00"
   },
   "decide_base": {
    "name": "GLiNER Decide (untrained)",
@@ -56,7 +56,7 @@
    ],
    "scores": {},
    "error": "401 Client Error: Unauthorized for url: https://api.fastino.ai/v1/chat/completions",
-   "error_at": "2026-12-15T12:22:54.907106+00:00"
+   "error_at": "2026-12-16T12:16:09.369254+00:00"
   },
   "experts": {
    "name": "FantasyPros experts",
@@ -64,70 +64,70 @@
    "model": "weekly expert consensus",
    "params": "humans",
    "lineup": [
-    "00-0033873",
+    "00-0036442",
     "00-0038134",
     "00-0036223",
-    "00-0036912",
-    "00-0039915",
+    "00-0037247",
+    "00-0039337",
     "00-0040663",
-    "00-0039337"
+    "00-0040719"
    ],
    "scores": {
     "00-0033873": {
-     "score": 19.7,
-     "expert_rank": "QB4"
+     "score": 18.7,
+     "expert_rank": "QB9"
     },
     "00-0036223": {
-     "score": 16.7,
-     "expert_rank": "RB7"
+     "score": 19.2,
+     "expert_rank": "RB6"
     },
     "00-0036442": {
-     "score": 19.4,
-     "expert_rank": "QB5"
+     "score": 22.1,
+     "expert_rank": "QB2"
     },
     "00-0036912": {
-     "score": 18.3,
-     "expert_rank": "WR5"
+     "score": 12.2,
+     "expert_rank": "WR25"
     },
     "00-0037247": {
-     "score": 0.0,
-     "expert_rank": null
+     "score": 13.8,
+     "expert_rank": "WR15"
     },
     "00-0037840": {
-     "score": 9.9,
-     "expert_rank": "RB29"
+     "score": 11.5,
+     "expert_rank": "RB27"
     },
     "00-0038134": {
-     "score": 21.3,
-     "expert_rank": "RB2"
+     "score": 20.6,
+     "expert_rank": "RB4"
     },
     "00-0038606": {
-     "score": 0.0,
-     "expert_rank": null
+     "score": 13.7,
+     "expert_rank": "WR17"
     },
     "00-0039337": {
-     "score": 12.7,
-     "expert_rank": "WR21"
+     "score": 13.8,
+     "expert_rank": "WR16"
     },
     "00-0039915": {
-     "score": 13.1,
-     "expert_rank": "WR20"
+     "score": 13.6,
+     "expert_rank": "WR18"
     },
     "00-0040128": {
-     "score": 10.5,
+     "score": 11.0,
      "expert_rank": "TE8"
     },
     "00-0040663": {
-     "score": 10.8,
-     "expert_rank": "TE5"
+     "score": 11.2,
+     "expert_rank": "TE7"
     },
     "00-0040719": {
-     "score": 4.0,
-     "expert_rank": "RB54"
+     "score": 14.4,
+     "expert_rank": "RB17"
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-15T12:22:54.907106+00:00"
+   "set_at": "2026-12-16T12:16:09.369254+00:00"
   },
   "season_avg": {
    "name": "Season-average manager",
@@ -185,7 +185,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-15T12:22:54.907106+00:00"
+   "set_at": "2026-12-16T12:16:09.369254+00:00"
   },
   "hot_hand": {
    "name": "Hot-hand manager",
@@ -243,7 +243,7 @@
     }
    },
    "fill_ins": {},
-   "set_at": "2026-12-15T12:22:54.907106+00:00"
+   "set_at": "2026-12-16T12:16:09.369254+00:00"
   }
  }
 }
